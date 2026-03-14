@@ -1,0 +1,529 @@
+:root {
+  --bg: #f6efe5;
+  --bg-soft: rgba(255, 252, 247, 0.7);
+  --ink: #18222d;
+  --muted: #5d6874;
+  --line: rgba(24, 34, 45, 0.1);
+  --accent: #d95f2a;
+  --accent-deep: #a63f17;
+  --teal: #1f7a7a;
+  --gold: #e0a11b;
+  --danger: #b33434;
+  --card: rgba(255, 250, 243, 0.78);
+  --shadow: 0 20px 60px rgba(104, 67, 23, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Space Grotesk", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, rgba(217, 95, 42, 0.22), transparent 35%),
+    radial-gradient(circle at top right, rgba(31, 122, 122, 0.18), transparent 30%),
+    linear-gradient(180deg, #f9f3ea 0%, #f1e7d9 100%);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.page-shell {
+  width: min(1200px, calc(100% - 32px));
+  margin: 24px auto 48px;
+}
+
+.hero,
+.section,
+.impact-banner {
+  backdrop-filter: blur(18px);
+}
+
+.hero {
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background: linear-gradient(160deg, rgba(255, 252, 247, 0.9), rgba(250, 238, 221, 0.75));
+  box-shadow: var(--shadow);
+}
+
+.topbar,
+.hero-grid,
+.section-heading,
+.analytics-layout,
+.problem-solution-grid,
+.architecture-grid,
+.impact-banner,
+.hero-actions,
+.hero-points,
+.topbar-links,
+.student-overview,
+.admin-stats,
+.impact-pills {
+  display: flex;
+}
+
+.topbar,
+.section-heading,
+.card-head,
+.impact-banner {
+  justify-content: space-between;
+}
+
+.topbar,
+.card-head,
+.metric-row,
+.student-overview,
+.admin-stats {
+  align-items: center;
+}
+
+.topbar-links,
+.hero-actions,
+.hero-points,
+.problem-solution-grid,
+.analytics-layout,
+.architecture-grid,
+.impact-pills {
+  gap: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand-mark {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  color: #fff7ef;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--accent), var(--teal));
+}
+
+.brand p,
+.brand span,
+.eyebrow,
+.card-kicker,
+.signal-label,
+.mini-grid span,
+.admin-stats span,
+.student-overview span {
+  margin: 0;
+}
+
+.brand p {
+  font-weight: 700;
+}
+
+.brand span,
+.topbar-links a,
+.hero-text,
+.info-card li,
+.stack-card p,
+.impact-pills span,
+.roadmap-head p,
+.signal-note,
+.mini-grid p,
+.metric-row span {
+  color: var(--muted);
+}
+
+.hero-grid {
+  margin-top: 56px;
+  gap: 28px;
+}
+
+.hero-copy,
+.hero-panel,
+.student-card,
+.admin-card {
+  flex: 1;
+}
+
+.eyebrow,
+.card-kicker {
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  color: var(--accent-deep);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  line-height: 1.05;
+}
+
+h1,
+h2 {
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+}
+
+h1 {
+  max-width: 12ch;
+  font-size: clamp(3rem, 7vw, 5.5rem);
+  margin: 12px 0 18px;
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  max-width: 12ch;
+}
+
+.hero-text {
+  max-width: 58ch;
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+
+.primary-btn,
+.ghost-btn,
+select {
+  border-radius: 999px;
+  font: inherit;
+}
+
+.primary-btn,
+.ghost-btn {
+  padding: 12px 18px;
+  border: 1px solid var(--line);
+  transition: transform 180ms ease, background 180ms ease;
+}
+
+.primary-btn {
+  background: var(--ink);
+  color: #fff8ef;
+}
+
+.ghost-btn {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+.primary-btn:hover,
+.ghost-btn:hover {
+  transform: translateY(-2px);
+}
+
+.hero-points {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0 0;
+  flex-wrap: wrap;
+}
+
+.hero-points li,
+.impact-pills span {
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid rgba(24, 34, 45, 0.08);
+}
+
+.hero-panel,
+.info-card,
+.analytics-card,
+.stack-card,
+.impact-banner {
+  border: 1px solid var(--line);
+  background: var(--card);
+  box-shadow: var(--shadow);
+}
+
+.hero-panel {
+  padding: 20px;
+  border-radius: 24px;
+}
+
+.signal-card {
+  padding: 22px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, rgba(24, 34, 45, 0.95), rgba(31, 122, 122, 0.85));
+  color: #fff8ef;
+}
+
+.signal-value {
+  margin: 10px 0;
+  font-size: 3.2rem;
+  font-weight: 700;
+}
+
+.signal-note {
+  color: rgba(255, 248, 239, 0.72);
+  line-height: 1.6;
+}
+
+.mini-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.mini-grid article,
+.stack-card,
+.info-card,
+.analytics-card {
+  padding: 20px;
+  border-radius: 22px;
+}
+
+.mini-grid article {
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid var(--line);
+}
+
+.mini-grid strong {
+  display: block;
+  margin: 10px 0 4px;
+  font-size: 1.6rem;
+}
+
+.section {
+  margin-top: 24px;
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background: rgba(255, 250, 243, 0.66);
+}
+
+.section-heading {
+  align-items: end;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.problem-solution-grid,
+.analytics-layout {
+  flex-wrap: wrap;
+}
+
+.info-card ul,
+.roadmap ul {
+  margin: 16px 0 0;
+  padding-left: 18px;
+}
+
+.info-card li,
+.roadmap li,
+.stack-card p {
+  line-height: 1.7;
+}
+
+.accent-card {
+  background: linear-gradient(160deg, rgba(217, 95, 42, 0.16), rgba(224, 161, 27, 0.16));
+}
+
+.analytics-card {
+  min-width: 300px;
+}
+
+select {
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.student-overview,
+.admin-stats {
+  margin: 20px 0;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.student-overview div,
+.admin-stats div {
+  flex: 1;
+  min-width: 120px;
+  padding: 14px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid var(--line);
+}
+
+.student-overview strong,
+.admin-stats strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 1.35rem;
+}
+
+.metric-bars {
+  display: grid;
+  gap: 14px;
+}
+
+.metric-row {
+  display: grid;
+  grid-template-columns: 100px 1fr 52px;
+  gap: 12px;
+}
+
+.bar-track {
+  height: 12px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: rgba(24, 34, 45, 0.08);
+}
+
+.bar-fill {
+  height: 100%;
+  width: 0;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--accent), #f08d3c);
+  transition: width 450ms ease;
+}
+
+.bar-fill.warm {
+  background: linear-gradient(90deg, var(--gold), #f5cc62);
+}
+
+.bar-fill.cool {
+  background: linear-gradient(90deg, var(--teal), #53a9a9);
+}
+
+.roadmap {
+  margin-top: 24px;
+  padding: 18px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.48);
+  border: 1px solid var(--line);
+}
+
+.roadmap-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+#roadmap-list {
+  padding-left: 18px;
+}
+
+.heatmap {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.heat-cell {
+  min-height: 82px;
+  padding: 12px;
+  border-radius: 18px;
+  color: #fff8ef;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transform: translateY(12px);
+  opacity: 0;
+  animation: rise 500ms ease forwards;
+}
+
+.heat-cell span {
+  font-size: 0.82rem;
+  opacity: 0.84;
+}
+
+.heat-cell strong {
+  font-size: 1.35rem;
+}
+
+.architecture-grid {
+  flex-wrap: wrap;
+}
+
+.stack-card {
+  flex: 1 1 220px;
+}
+
+.stack-card.wide {
+  flex-basis: 100%;
+  background: linear-gradient(135deg, rgba(31, 122, 122, 0.12), rgba(255, 255, 255, 0.45));
+}
+
+.impact-banner {
+  padding: 24px 28px;
+  border-radius: 28px;
+  align-items: center;
+  gap: 20px;
+  background: linear-gradient(135deg, rgba(24, 34, 45, 0.92), rgba(166, 63, 23, 0.92));
+  color: #fff8ef;
+}
+
+.impact-banner .eyebrow,
+.impact-banner h2,
+.impact-banner .impact-pills span {
+  color: inherit;
+}
+
+.small-btn {
+  padding: 10px 14px;
+}
+
+@keyframes rise {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 860px) {
+  .page-shell {
+    width: min(100% - 20px, 1200px);
+  }
+
+  .topbar,
+  .hero-grid,
+  .section-heading,
+  .roadmap-head,
+  .impact-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .topbar-links {
+    flex-wrap: wrap;
+  }
+
+  .metric-row {
+    grid-template-columns: 1fr;
+  }
+
+  .heatmap {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .hero,
+  .section,
+  .impact-banner {
+    padding: 20px;
+    border-radius: 22px;
+  }
+
+  h1 {
+    font-size: 2.8rem;
+  }
+
+  .mini-grid,
+  .heatmap {
+    grid-template-columns: 1fr;
+  }
+}

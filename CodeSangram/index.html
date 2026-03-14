@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduNexus AI | Academic Intelligence Ecosystem</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <nav class="topbar">
+        <div class="brand">
+          <span class="brand-mark">EN</span>
+          <div>
+            <p>EduNexus AI</p>
+            <span>Agentic Academic Intelligence Ecosystem</span>
+          </div>
+        </div>
+        <div class="topbar-links">
+          <a href="#modules">Modules</a>
+          <a href="#analytics">Analytics</a>
+          <a href="#architecture">Architecture</a>
+        </div>
+      </nav>
+
+      <div class="hero-grid">
+        <section class="hero-copy">
+          <p class="eyebrow">Where Data Thinks. Students Grow.</p>
+          <h1>Predict academic risk early and turn raw campus data into action.</h1>
+          <p class="hero-text">
+            EduNexus AI brings together predictive intelligence, behavioral analytics, and
+            agent-driven recommendations to help institutions intervene before performance drops.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="#analytics">Explore Live Prototype</a>
+            <a class="ghost-btn" href="#impact">View Impact</a>
+          </div>
+          <ul class="hero-points">
+            <li>Student performance prediction</li>
+            <li>Weak subject detection</li>
+            <li>AI-generated study blueprints</li>
+          </ul>
+        </section>
+
+        <aside class="hero-panel">
+          <div class="signal-card">
+            <p class="signal-label">Institution Pulse</p>
+            <div class="signal-value">82%</div>
+            <p class="signal-note">Students classified as stable after early intervention workflows.</p>
+          </div>
+          <div class="mini-grid">
+            <article>
+              <span>High Risk</span>
+              <strong>41</strong>
+              <p>flagged this week</p>
+            </article>
+            <article>
+              <span>Study Plans</span>
+              <strong>128</strong>
+              <p>generated today</p>
+            </article>
+            <article>
+              <span>Engagement</span>
+              <strong>+19%</strong>
+              <p>from last month</p>
+            </article>
+            <article>
+              <span>Dropout Risk</span>
+              <strong>6.2%</strong>
+              <p>institution average</p>
+            </article>
+          </div>
+        </aside>
+      </div>
+    </header>
+
+    <main>
+      <section class="section problem-solution">
+        <div class="section-heading">
+          <p class="eyebrow">Why It Matters</p>
+          <h2>Traditional academic tracking reacts too late.</h2>
+        </div>
+        <div class="problem-solution-grid">
+          <article class="info-card">
+            <h3>Current Challenges</h3>
+            <ul>
+              <li>No predictive academic analysis</li>
+              <li>Weak early warning systems</li>
+              <li>Generic feedback instead of personal guidance</li>
+              <li>Manual evaluation and delayed intervention</li>
+              <li>Underused student performance data</li>
+            </ul>
+          </article>
+          <article class="info-card accent-card">
+            <h3>EduNexus Response</h3>
+            <ul>
+              <li>Risk scoring from academic and behavioral features</li>
+              <li>Autonomous recommendation engine for personalized action</li>
+              <li>Department-wide intelligence dashboards</li>
+              <li>Weekly study planning tailored to weak subjects</li>
+              <li>Secure role-based academic data workflows</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="analytics" class="section analytics">
+        <div class="section-heading">
+          <p class="eyebrow">Interactive Analytics</p>
+          <h2>Sample student intelligence generated from academic signals.</h2>
+        </div>
+
+        <div class="analytics-layout">
+          <article class="analytics-card student-card">
+            <div class="card-head">
+              <div>
+                <p class="card-kicker">Student Module</p>
+                <h3>Predictive Student Profile</h3>
+              </div>
+              <select id="student-select" aria-label="Select student profile">
+                <option value="aisha">Aisha Khan</option>
+                <option value="rohan">Rohan Mehta</option>
+                <option value="neha">Neha Verma</option>
+              </select>
+            </div>
+
+            <div class="student-overview">
+              <div>
+                <span>Risk Tier</span>
+                <strong id="risk-tier">Moderate</strong>
+              </div>
+              <div>
+                <span>Risk Score</span>
+                <strong id="risk-score">48%</strong>
+              </div>
+              <div>
+                <span>Weak Subject</span>
+                <strong id="weak-subject">Statistics</strong>
+              </div>
+            </div>
+
+            <div class="metric-bars">
+              <div class="metric-row">
+                <label>Attendance</label>
+                <div class="bar-track"><div id="attendance-bar" class="bar-fill"></div></div>
+                <span id="attendance-value">74%</span>
+              </div>
+              <div class="metric-row">
+                <label>Assignments</label>
+                <div class="bar-track"><div id="assignment-bar" class="bar-fill warm"></div></div>
+                <span id="assignment-value">68%</span>
+              </div>
+              <div class="metric-row">
+                <label>Engagement</label>
+                <div class="bar-track"><div id="engagement-bar" class="bar-fill cool"></div></div>
+                <span id="engagement-value">58%</span>
+              </div>
+            </div>
+
+            <div class="roadmap">
+              <div class="roadmap-head">
+                <h4>AI Weekly Roadmap</h4>
+                <p id="roadmap-summary">Focus on practice-heavy revision and attendance recovery.</p>
+              </div>
+              <ul id="roadmap-list"></ul>
+            </div>
+          </article>
+
+          <article id="modules" class="analytics-card admin-card">
+            <div class="card-head">
+              <div>
+                <p class="card-kicker">Admin Module</p>
+                <h3>Risk Heatmap Snapshot</h3>
+              </div>
+              <button id="shuffle-btn" class="ghost-btn small-btn" type="button">Refresh Signals</button>
+            </div>
+
+            <div class="heatmap" id="heatmap"></div>
+
+            <div class="admin-stats">
+              <div>
+                <span>Department at Risk</span>
+                <strong id="dept-risk">Computer Science</strong>
+              </div>
+              <div>
+                <span>Dropout Probability</span>
+                <strong id="dropout-risk">8.4%</strong>
+              </div>
+              <div>
+                <span>Engagement Delta</span>
+                <strong id="engagement-delta">+12%</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="architecture" class="section architecture">
+        <div class="section-heading">
+          <p class="eyebrow">Architecture</p>
+          <h2>Built as a modular intelligence stack.</h2>
+        </div>
+        <div class="architecture-grid">
+          <article class="stack-card">
+            <h3>Frontend</h3>
+            <p>React.js or modern web UI for dashboards, student journeys, and admin monitoring.</p>
+          </article>
+          <article class="stack-card">
+            <h3>Backend</h3>
+            <p>Spring Boot or Node.js for authentication, secure APIs, and orchestration logic.</p>
+          </article>
+          <article class="stack-card">
+            <h3>AI Engine</h3>
+            <p>Python with Scikit-learn or TensorFlow for classification, feature engineering, and risk modeling.</p>
+          </article>
+          <article class="stack-card">
+            <h3>Data Layer</h3>
+            <p>MySQL or MongoDB for academic records, engagement metrics, and anonymized analytics.</p>
+          </article>
+          <article class="stack-card wide">
+            <h3>Intelligent Recommendation Agent</h3>
+            <p>
+              Converts prediction outputs into study plans, mentor prompts, weak subject recovery flows,
+              and intervention triggers for institutions.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="impact" class="section impact">
+        <div class="impact-banner">
+          <div>
+            <p class="eyebrow">Projected Outcomes</p>
+            <h2>From reactive evaluation to proactive academic empowerment.</h2>
+          </div>
+          <div class="impact-pills">
+            <span>15-25% consistency improvement</span>
+            <span>Earlier intervention for at-risk students</span>
+            <span>Institution-wide planning intelligence</span>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
